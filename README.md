@@ -2,8 +2,6 @@
 
 **FinSight** is a premium, full-stack personal finance application designed to help users track spending, manage budgets, and generate intelligent financial insights using AI. Built as a showcase of modern web development and AI integration.
 
-![Dashboard Preview](/public/logo.png) *Replace with a real screenshot of the dashboard*
-
 ## 🚀 Key Features
 
 - **Automated Monthly Reports**: A Vercel Cron Job automatically compiles your monthly spending data and uses Gemini to email you a beautifully formatted, AI-driven financial report on the 1st of every month.
